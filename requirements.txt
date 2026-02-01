@@ -1,0 +1,8 @@
+# Este archivo le dice a Python qué herramientas externas necesitamos.
+# En este caso, solo necesitamos 'streamlit' para crear la página web.
+
+streamlit
+requests
+pillow
+numpy
+numpy-stl
